@@ -1,3 +1,4 @@
+#include <behaviors/runtime_tapdance.dtsi>
 #include <zephyr/dt-bindings/input/input-event-codes.h>
 
 #include "dya_dash.dtsi"

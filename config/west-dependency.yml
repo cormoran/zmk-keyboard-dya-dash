@@ -15,7 +15,7 @@ manifest:
       import:
         file: app/west.yml
       clone-depth: 1
-      revision: main+dya
+      revision: 6a60b90ffc776e5552dc86c19c4dc66b0e131753  # main+dya
     - name: zephyr
       revision: v4.1.0+zmk-fixes+nrf-half-duplex-uart
       clone-depth: 1
@@ -49,14 +49,20 @@ manifest:
     - name: zmk-module-ble-management
     - name: zmk-module-battery-history
     - name: zmk-module-runtime-input-processor
+      revision: 5a4bccc5bd80b4f1270a985ade5d468701eb2058  # main
     - name: zmk-behavior-runtime-sensor-rotate
       revision: feat/custom-settings-storage
     - name: zmk-module-settings-rpc
     - name: zmk-feature-input-stream
     - name: zmk-feature-module-physical-layout
     - name: zmk-feature-custom-settings
+      revision: 050c2b736e8bac74c3db14619a4c3f8f1a55d4f4  # main
     - name: zmk-feature-runtime-combo
+      revision: 05eb97b1cc6f8833cb6ef7f56bd6e84f18990b96  # main
     - name: zmk-feature-runtime-macro
+      revision: f8a15d176b9caec3c279c637463faa9ba8056f6d  # main
+    - name: zmk-feature-runtime-tapdance
+      revision: e1f0fa2c8b0d72434e2277e07e7dddb4ce071ce8  # main
     - name: zmk-module-devtool
     - name: zmk-feature-studio-rpc-perf
     - name: zmk-feature-zephyr-setting-expose
