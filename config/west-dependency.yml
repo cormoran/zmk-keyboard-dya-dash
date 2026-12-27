@@ -61,6 +61,8 @@ manifest:
       revision: 05eb97b1cc6f8833cb6ef7f56bd6e84f18990b96  # main
     - name: zmk-feature-runtime-macro
       revision: f8a15d176b9caec3c279c637463faa9ba8056f6d  # main
+    - name: zmk-feature-runtime-tapdance
+      revision: e1f0fa2c8b0d72434e2277e07e7dddb4ce071ce8  # main
     - name: zmk-module-devtool
     - name: zmk-feature-studio-rpc-perf
     - name: zmk-feature-zephyr-setting-expose
